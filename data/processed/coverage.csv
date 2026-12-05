@@ -1,0 +1,41 @@
+commodity,category,unit,first_month,last_month,months,splice
+Arugula,vegetables and fruits,kg,2025-01,2026-09,21,cairo label only
+"Beans (fava, dry)",pulses and nuts,kg,2010-08,2026-09,191,chained at 2022-10-15
+Beans (green),pulses and nuts,kg,2025-01,2026-09,21,cairo label only
+Beans (kidney),pulses and nuts,kg,2025-01,2026-09,21,cairo label only
+Cheese,milk and dairy,kg,2015-10,2022-10,84,national average only
+"Cheese (local, Koreish)",milk and dairy,kg,2025-01,2026-09,21,cairo label only
+"Cheese (local, processed, Nesto)",milk and dairy,piece,2021-01,2026-03,63,cairo label only
+Cheese (picon),milk and dairy,piece,2015-10,2022-10,84,national average only
+Cucumbers (medium sized),vegetables and fruits,kg,2021-01,2026-03,63,cairo label only
+Eggplants,vegetables and fruits,kg,2025-01,2026-09,21,cairo label only
+Eggs,"meat, fish and eggs",piece,2013-01,2022-10,116,national average only
+Eggs (medium size),"meat, fish and eggs",piece,2021-01,2026-09,68,cairo label only
+Fish (tilapia),"meat, fish and eggs",kg,2015-10,2026-03,66,chained at 2015-12-15
+Garlic,vegetables and fruits,kg,2010-08,2022-10,145,national average only
+Ghee (artificial),oil and fats,kg,2010-08,2015-09,60,national average only
+Ghee (natural),oil and fats,kg,2010-08,2022-10,145,national average only
+Lentils,pulses and nuts,kg,2010-08,2026-09,191,chained at 2022-10-15
+Meat (beef),"meat, fish and eggs",kg,2010-08,2015-09,61,national average only
+"Meat (beef, without bones)","meat, fish and eggs",kg,2015-10,2022-10,84,national average only
+Meat (buffalo),"meat, fish and eggs",kg,2025-01,2026-09,21,cairo label only
+"Meat (chicken, farm)","meat, fish and eggs",kg,2021-01,2026-09,68,cairo label only
+"Meat (chicken, frozen)","meat, fish and eggs",kg,2010-08,2022-10,145,national average only
+Melons (cantaloupe),vegetables and fruits,kg,2025-05,2026-09,9,cairo label only
+Milk,milk and dairy,litre,2015-10,2015-12,3,national average only
+Milk (fresh),milk and dairy,kg,2021-01,2026-09,68,cairo label only
+Oil (cotton),oil and fats,kg,2021-01,2026-09,68,cairo label only
+Oil (maize),oil and fats,kg,2010-08,2022-10,142,national average only
+Oil (mixed),oil and fats,kg,2015-10,2022-10,84,national average only
+Oil (sunflower),oil and fats,kg,2015-07,2022-10,87,national average only
+Onions,vegetables and fruits,kg,2025-01,2026-09,21,cairo label only
+Onions (red),vegetables and fruits,kg,2010-08,2022-10,142,national average only
+Onions (white),vegetables and fruits,kg,2010-08,2015-12,64,national average only
+Oranges,vegetables and fruits,kg,2025-01,2026-04,12,cairo label only
+Pasta,cereals and tubers,kg,2010-08,2026-03,186,chained at 2022-10-15
+Potatoes,cereals and tubers,kg,2010-08,2022-10,145,national average only
+Rice,cereals and tubers,kg,2010-08,2026-09,190,chained at 2022-10-15
+Sugar,miscellaneous food,kg,2010-08,2026-03,186,chained at 2022-10-15
+Tomatoes,vegetables and fruits,kg,2010-08,2026-09,191,chained at 2022-10-15
+Wheat flour,cereals and tubers,kg,2010-08,2022-10,145,national average only
+"Wheat flour (unpacked, 72%)",cereals and tubers,kg,2021-01,2026-09,68,cairo label only

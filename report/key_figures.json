@@ -1,0 +1,178 @@
+{
+  "window": {
+    "start": "2021-01",
+    "end": "2026-09",
+    "months_in_window": 69,
+    "months_with_data": 68,
+    "missing_months": [
+      "2026-04"
+    ]
+  },
+  "commodities_analysed": 14,
+  "headline_cpi_2021_2025_pct": 123.1,
+  "headline_source": "World Bank WDI FP.CPI.TOTL (index 2010=100): 318.94 (2021) -> 711.63 (2025)",
+  "basket": {
+    "items": 9,
+    "cost_2021_egp": 479.91,
+    "cost_2025_egp": 1275.72,
+    "cost_latest_egp": 1346.75,
+    "change_2021_2025_pct": 165.8,
+    "change_2021_latest_pct": 180.6,
+    "peak_index": 318.0,
+    "peak_month": "2026-05",
+    "latest_index": 285.7
+  },
+  "fastest_mover": {
+    "commodity": "Cheese (local, processed, Nesto)",
+    "change_2021_2025_pct": 273.6,
+    "price_2021_egp": 1.39,
+    "price_2025_egp": 5.18,
+    "cagr_pct": 39.0
+  },
+  "slowest_mover": {
+    "commodity": "Tomatoes",
+    "change_2021_2025_pct": 105.5
+  },
+  "median_item_change_pct": 199.3,
+  "items_above_headline": 12,
+  "top_contributor": {
+    "commodity": "Meat (chicken, farm)",
+    "share_of_increase_pct": 28.7
+  },
+  "top3_share_of_increase_pct": 56.5,
+  "real_change_vs_headline_pct": 19.1,
+  "items_that_doubled": 14,
+  "peak_yoy": {
+    "pct": 86.9,
+    "month": "2023-02"
+  },
+  "latest_yoy": {
+    "pct": 9.0,
+    "month": "2026-09"
+  },
+  "dishes": {
+    "Foul medames plate": {
+      "cost_2021_egp": 6.37,
+      "cost_2025_egp": 16.09,
+      "cost_latest_egp": 16.6,
+      "change_2021_2025_pct": 152.6,
+      "change_2021_latest_pct": 160.5,
+      "last_month_used": "2026-09"
+    },
+    "Koshary plate": {
+      "cost_2021_egp": 3.26,
+      "cost_2025_egp": 9.62,
+      "cost_latest_egp": 10.2,
+      "change_2021_2025_pct": 195.3,
+      "change_2021_latest_pct": 213.0,
+      "last_month_used": "2026-03"
+    },
+    "Chicken and rice plate": {
+      "cost_2021_egp": 8.26,
+      "cost_2025_egp": 23.44,
+      "cost_latest_egp": 23.76,
+      "change_2021_2025_pct": 183.8,
+      "change_2021_latest_pct": 187.6,
+      "last_month_used": "2026-09"
+    }
+  },
+  "ranking": [
+    {
+      "commodity": "Cheese (local, processed, Nesto)",
+      "change_2021_2025_pct": 273.6,
+      "change_2021_latest_pct": 300.3
+    },
+    {
+      "commodity": "Eggs (medium size)",
+      "change_2021_2025_pct": 228.8,
+      "change_2021_latest_pct": 187.0
+    },
+    {
+      "commodity": "Lentils",
+      "change_2021_2025_pct": 222.0,
+      "change_2021_latest_pct": 224.5
+    },
+    {
+      "commodity": "Pasta",
+      "change_2021_2025_pct": 220.1,
+      "change_2021_latest_pct": 222.2
+    },
+    {
+      "commodity": "Fish (tilapia)",
+      "change_2021_2025_pct": 216.3,
+      "change_2021_latest_pct": 212.4
+    },
+    {
+      "commodity": "Rice",
+      "change_2021_2025_pct": 215.2,
+      "change_2021_latest_pct": 214.7
+    },
+    {
+      "commodity": "Sugar",
+      "change_2021_2025_pct": 210.5,
+      "change_2021_latest_pct": 226.3
+    },
+    {
+      "commodity": "Wheat flour (unpacked, 72%)",
+      "change_2021_2025_pct": 188.1,
+      "change_2021_latest_pct": 196.7
+    },
+    {
+      "commodity": "Meat (chicken, farm)",
+      "change_2021_2025_pct": 184.4,
+      "change_2021_latest_pct": 176.3
+    },
+    {
+      "commodity": "Cucumbers (medium sized)",
+      "change_2021_2025_pct": 178.0,
+      "change_2021_latest_pct": 217.4
+    },
+    {
+      "commodity": "Oil (cotton)",
+      "change_2021_2025_pct": 172.7,
+      "change_2021_latest_pct": 184.1
+    },
+    {
+      "commodity": "Milk (fresh)",
+      "change_2021_2025_pct": 125.7,
+      "change_2021_latest_pct": 140.5
+    },
+    {
+      "commodity": "Beans (fava, dry)",
+      "change_2021_2025_pct": 107.6,
+      "change_2021_latest_pct": 117.8
+    },
+    {
+      "commodity": "Tomatoes",
+      "change_2021_2025_pct": 105.5,
+      "change_2021_latest_pct": 287.3
+    }
+  ],
+  "volatility_top": [
+    {
+      "commodity": "Tomatoes",
+      "ann_volatility_pct": 105.8,
+      "change_2021_2025_pct": 105.5
+    },
+    {
+      "commodity": "Cucumbers (medium sized)",
+      "ann_volatility_pct": 47.0,
+      "change_2021_2025_pct": 178.0
+    },
+    {
+      "commodity": "Meat (chicken, farm)",
+      "ann_volatility_pct": 35.1,
+      "change_2021_2025_pct": 184.4
+    },
+    {
+      "commodity": "Sugar",
+      "ann_volatility_pct": 25.6,
+      "change_2021_2025_pct": 210.5
+    },
+    {
+      "commodity": "Wheat flour (unpacked, 72%)",
+      "ann_volatility_pct": 23.4,
+      "change_2021_2025_pct": 188.1
+    }
+  ]
+}

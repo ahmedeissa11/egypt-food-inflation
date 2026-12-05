@@ -1,0 +1,15 @@
+commodity,category,unit,months_used,price_2021_egp,price_2025_egp,price_latest_egp,change_2021_2025_pct,change_2021_latest_pct,cagr_2021_2025_pct,ann_volatility_pct
+"Cheese (local, processed, Nesto)",milk and dairy,piece,63,1.39,5.18,5.55,273.6,300.3,39.0,11.5
+Eggs (medium size),"meat, fish and eggs",piece,68,1.64,5.38,4.7,228.8,187.0,34.7,19.2
+Lentils,pulses and nuts,kg,68,19.3,62.12,62.62,222.0,224.5,34.0,22.0
+Pasta,cereals and tubers,kg,63,8.91,28.53,28.72,220.1,222.2,33.8,16.6
+Fish (tilapia),"meat, fish and eggs",kg,63,29.86,94.45,93.28,216.3,212.4,33.4,18.2
+Rice,cereals and tubers,kg,68,9.27,29.22,29.18,215.2,214.7,33.2,18.5
+Sugar,miscellaneous food,kg,63,13.49,41.9,44.02,210.5,226.3,32.7,25.6
+"Wheat flour (unpacked, 72%)",cereals and tubers,kg,68,7.77,22.39,23.06,188.1,196.7,30.3,23.4
+"Meat (chicken, farm)","meat, fish and eggs",kg,68,30.94,87.97,85.49,184.4,176.3,29.9,35.1
+Cucumbers (medium sized),vegetables and fruits,kg,63,7.26,20.19,23.05,178.0,217.4,29.1,47.0
+Oil (cotton),oil and fats,kg,68,27.33,74.53,77.65,172.7,184.1,28.5,21.5
+Milk (fresh),milk and dairy,kg,68,14.48,32.68,34.82,125.7,140.5,22.6,10.9
+"Beans (fava, dry)",pulses and nuts,kg,68,26.09,54.17,56.84,107.6,117.8,20.0,16.8
+Tomatoes,vegetables and fruits,kg,68,5.18,10.64,20.05,105.5,287.3,19.7,105.8
