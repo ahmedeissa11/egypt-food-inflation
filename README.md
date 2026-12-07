@@ -5,7 +5,7 @@ What got more expensive inside the Egyptian food basket, and what that does to t
 Fourteen staples, 68 months of official retail prices, one fixed basket and three fixed recipes.
 Every number in this repository comes from the files in `data/raw` through the scripts in `src`.
 
-**Yazan** · December 2026
+**Ahmed Mansour** · December 2026
 
 | | |
 |---|---|
